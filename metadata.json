@@ -1,0 +1,5 @@
+{
+  "name": "Portrait Pro AI",
+  "description": "An AI-powered web application that transforms user selfies into professional headshots. The app automatically corrects lighting, removes backgrounds, upscales quality, and replaces outfits with business attire, providing multiple options for female users.",
+  "requestFramePermissions": []
+}
